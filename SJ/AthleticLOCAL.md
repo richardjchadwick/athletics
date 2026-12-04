@@ -2,8 +2,8 @@
 
 ### Assumptions
 - You have a username/password for athleticlive
-- X: is configured using subst to point to C:\tfmeets6\Current Meet
-- Y: is configured using subst to point to C:\tfmeets6\Current Meet\lynx
+- X: is configured using subst to point to `C:\tfmeets6\Current Meet`
+- Y: is configured using subst to point to `C:\tfmeets6\Current Meet\lynx`
 - Files from previous meets should have been moved to another folder
 - in X: the following subdirectories should exist
   ```
@@ -60,7 +60,7 @@
 <img width="1018" height="259" alt="track-connection" src="https://github.com/user-attachments/assets/a024b947-f5d0-4101-b85d-ea259b087e39" />
 
 - [ ] Configure Image Export
-  - SJTC1 is configured with Y: pointing to C:\tfmeets6\Current Meet\lynx
+  - SJTC1 is configured with Y: pointing to `C:\tfmeets6\Current Meet\lynx`
   - Turn on/off Generate Athlete Images and Generate Top Finisher Images as you desire
   - Window 1 is your left (or only) camera
     - I usually have this set to the outside camera for sprints
