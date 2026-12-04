@@ -16,7 +16,7 @@ jobs:
           args: >-
             SJ/AthleticLOCAL.md
             -t html
-            --pdf-enge=weasyprint
+            --pdf-engine=weasyprint
             --output=output/AthleticLOCAL.pdf
             --standalone
             --template=/.pandoc/templates/eisvogel.latex
