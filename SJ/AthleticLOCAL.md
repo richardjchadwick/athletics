@@ -1,6 +1,5 @@
 ## How to use AthleticLOCAL for Live Results
 
-
 ### Assumptions
 - You have a username/password for athleticlive
 - X: is configured using subst to point to C:\tfmeets6\Current Meet
