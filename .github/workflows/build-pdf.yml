@@ -1,6 +1,5 @@
 name: Build PDF
 on: [push]
-  workflow_dispatch:          # Allows you to click a button to run this manually
 
 jobs:
   build:
