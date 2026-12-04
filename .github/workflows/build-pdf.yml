@@ -14,7 +14,7 @@ jobs:
         uses: docker://pandoc/extra:3.8
         with:
           args: >-
-            AthleticLOCAL.md
+            SJ/AthleticLOCAL.md
             --output=output/AthleticLOCAL.pdf
             --standalone
             --template=/.pandoc/templates/eisvogel.latex
