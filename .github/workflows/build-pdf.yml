@@ -14,8 +14,8 @@ jobs:
         uses: docker://pandoc/extra:3.8
         with:
           args: >-
-            doc.md
-            --output=output/doc.pdf
+            AthleticLOCAL.md
+            --output=output/AthleticLOCAL.pdf
             --standalone
             --template=/.pandoc/templates/eisvogel.latex
             --toc
@@ -26,5 +26,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: document-pdf
-          path: output/doc.pdf
+          path: output/AthleticLOCAL.pdf
 
