@@ -26,5 +26,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: document-pdf
-          path: output/
+          path: output/doc.pdf
 
